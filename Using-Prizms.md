@@ -1,0 +1,1 @@
+LOCV doesn't use GitHub for its git repository, due to file size concerns.
