@@ -1,5 +1,3 @@
-### What is first
-
 ### What we will cover
 
 This page lists the variety of Computer Vision datasets that the communities uses to evaluate their work.
