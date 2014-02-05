@@ -1,3 +1,4 @@
 [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms)
 
-* git@github.com:timrdf/locv.git
+* Git repo: git@github.com:timrdf/locv.git
+* datahub.io entry: http://datahub.io/dataset/locv
