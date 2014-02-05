@@ -35,7 +35,7 @@ git clone git@github.com:timrdf/locv.git
 cd locv/data/source
 ```
 
-We can then record access metadata for the BMS-26 dataset listed at http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html using the following [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) commands. The access metadata ends up in our GitHub repository at [access.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl) and [page.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl).
+You can then record access metadata for the BMS-26 dataset listed at http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html using the following [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) commands. The access metadata ends up in our GitHub repository at [access.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl) and [page.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl).
 
 ```
 bash-3.2$ cd data/source/
