@@ -28,7 +28,7 @@ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user l
 
 #### Getting started with the data
 
-First, we need a copy of the repository and settle into the [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root):
+First, we get a copy of the repository and settle into the [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root):
 
 ```
 git clone git@github.com:timrdf/locv.git
