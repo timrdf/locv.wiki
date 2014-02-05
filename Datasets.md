@@ -9,4 +9,8 @@ source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl
 bash-3.2$ cd lmb-informatik-uni-freiburg-de/bms-26/
 bash-3.2$ cr-page.sh http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html
 source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl
+
+bash-3.2$ git add -f page.ttl access.ttl 
+bash-3.2$ git commit -m 'bms-26 metadata'
+bash-3.2$ git push
 ```
