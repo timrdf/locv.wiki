@@ -28,14 +28,14 @@ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user l
 
 #### Getting started with the data
 
-First, you need a copy of the repository and settle into the [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root):
+First, we need a copy of the repository and settle into the [data root](https://github.com/timrdf/csv2rdf4lod-automation/wiki/csv2rdf4lod-automation-data-root):
 
 ```
 git clone git@github.com:timrdf/locv.git
 cd locv/data/source
 ```
 
-You can then record access metadata for the BMS-26 dataset listed at http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html using the following [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) commands. The access metadata ends up in our GitHub repository at [access.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl) and [page.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl).
+We can then record access metadata for the BMS-26 dataset listed at http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html using the following [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) commands. The access metadata ends up in our GitHub repository at [access.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl) and [page.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl).
 
 ```
 bash-3.2$ cd data/source/
