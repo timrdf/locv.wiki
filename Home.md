@@ -1,1 +1,2 @@
-Welcome to the locv wiki!
+* [[Datasets]]
+* [[Using Prizms]]
