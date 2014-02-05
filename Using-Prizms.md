@@ -1,4 +1,4 @@
-Following along [Installing Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms):
+Following along with the steps at [Installing Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms):
 
 The prereqs:
 * Git repo: git@github.com:timrdf/locv.git
