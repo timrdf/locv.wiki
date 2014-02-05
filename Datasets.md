@@ -1,1 +1,12 @@
 http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html
+
+```
+bash-3.2$ cd data/source/
+bash-3.2$ cr-dcat-retrieval-url.sh bms-26 http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg_dataset.zip
+Q: Make directory for source-id/dataset-id: "lmb-informatik-uni-freiburg-de/bms-26" ? [y/n] y
+source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl
+
+bash-3.2$ cd lmb-informatik-uni-freiburg-de/bms-26/
+bash-3.2$ cr-page.sh http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html
+source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl
+```
