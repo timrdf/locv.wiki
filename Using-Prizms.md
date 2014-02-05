@@ -1,11 +1,12 @@
 Following steps [install Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms) on our server.
 
-The prereqs:
+### The prereqs
+
 * Base domain: http://locv.tw.rpi.edu
 * Git repo: git@github.com:timrdf/locv.git
 * datahub.io entry: http://datahub.io/dataset/locv
 
-Installation:
+### Installation
 
 Get curl:
 
