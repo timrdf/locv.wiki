@@ -1,1 +1,1 @@
-LOCV doesn't use GitHub for its data root, due to file size concerns.
+[Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms)
