@@ -1,6 +1,6 @@
 ### What we will cover
 
-This page lists the variety of Computer Vision datasets that the communities uses to evaluate their work.
+This page lists the variety of Computer Vision datasets that the community uses to evaluate their work.
 
 ### Let's get to it
 
