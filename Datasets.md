@@ -1,6 +1,4 @@
-http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html
-
-The following [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) commands result in [access.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl) and [page.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl):
+We can record access metadata ([access.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/access.ttl) and [page.ttl](https://github.com/timrdf/locv/blob/master/data/source/lmb-informatik-uni-freiburg-de/bms-26/page.ttl)) for the BMS-26 dataset listed at http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html using the following [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) commands.
 
 ```
 bash-3.2$ cd data/source/
