@@ -4,7 +4,7 @@
 
 ### What we will cover
 
-This page describes how to organize the variety of Computer Vision datasets using the Prizms Linked Data platform.
+This page describes how to organize the variety of Computer Vision datasets using the [Prizms](https://github.com/timrdf/prizms/wiki) Linked Data platform.
 
 ### Let's get to it
 
