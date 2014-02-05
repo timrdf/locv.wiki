@@ -5,5 +5,5 @@ The prereqs:
 * datahub.io entry: http://datahub.io/dataset/locv
 
 Commands:
-* sudo apt-get update; sudo apt-get install curl
-* cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")
+* `sudo apt-get update; sudo apt-get install curl`
+* `cd; bash < <(curl -sL http://purl.org/twc/install/prizms | grep -v "^#..bin/bash$")`
