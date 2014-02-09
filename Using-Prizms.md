@@ -61,6 +61,16 @@ Based on the new access metadata in the repository, the Prizms server will:
 * analyze the file formats of the zip and its contents,
 * extract the zip (capturing its provenance) 
 
+For example, for `source/vision-mas-ecp-fr/facades-benchmark-2011`, Prizms set up a new version `version/2011-May-31` with a `source/` directory containing the files:
+
+```
+cr-droid.ttl                    
+ground_truth_2011.zip           monge_42.png
+ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
+```
+
+
+
 ### What is next?
 
 * [[Datasets]]
