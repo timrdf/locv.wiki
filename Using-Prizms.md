@@ -113,6 +113,18 @@ ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
 
 All of the provenance and metadata (in RDF) gets published as the dataset with URI http://locv.tw.rpi.edu/source/vision-mas-ecp-fr/dataset/facades-benchmark-2011/version/2011-May-31. That dataset will mention the zip file that we downloaded (e.g. [ground_truth_2011.zip](http://locv.tw.rpi.edu/source/vision-mas-ecp-fr/file/facades-benchmark-2011/version/2011-May-31/source/ground_truth_2011.zip)), and the image files that we extracted from it (e.g. [monge_42.png](http://locv.tw.rpi.edu/source/vision-mas-ecp-fr/file/facades-benchmark-2011/version/2011-May-31/source/monge_42.png)). So, the data can be accessed by walking/querying its RDF metadata descriptions.
 
+[results](http://locv.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+foaf%3A+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%2F%3E%0D%0APREFIX+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0ASELECT+*%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Chttp%3A%2F%2Flocv.tw.rpi.edu%2Fsource%2Fvision-mas-ecp-fr%2Fdataset%2Ffacades-benchmark-2011%2Fversion%2F2011-May-31%3E+%7B+%0D%0A++++%3Fs+dcterms%3Aformat+%3Fo%0D%0A++%7D%0D%0A%7D++&format=text%2Fhtml&timeout=0&debug=on) of:
+
+```
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+SELECT *
+WHERE {
+  GRAPH <http://locv.tw.rpi.edu/source/vision-mas-ecp-fr/dataset/facades-benchmark-2011/version/2011-May-31> { 
+    ?s dcterms:format ?o
+  }
+}  
+```
 ### What is next?
 
 * [[Datasets]]
