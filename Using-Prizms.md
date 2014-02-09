@@ -61,7 +61,7 @@ Based on the new metadata in the repository (i.e, the access.ttl files above), t
 * analyze the file formats of the zip and its contents,
 * extract the zip (capturing its provenance) 
 
-For example, for `source/vision-mas-ecp-fr/facades-benchmark-2011`, Prizms set up a new version `version/2011-May-31` with a `source/` directory containing the files:
+For example, for the dataset `source/vision-mas-ecp-fr/facades-benchmark-2011`, Prizms set up a new version `version/2011-May-31` with a `source/` directory containing the files:
 
 ```
 cr-droid.ttl                    
