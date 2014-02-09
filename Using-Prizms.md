@@ -93,6 +93,11 @@ ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
    dcterms:hasPart <ground_truth_2011.zip/monge_42.png>;
 .
 
+<ground_truth_2011.zip/monge_42.png>
+   dcterms:isPartOf <ground_truth_2011.zip>;
+   dcterms:format   <http://provenanceweb.org/formats/pronom/fmt/11>;
+.
+
 <monge_42.png> dcterms:format <http://provenanceweb.org/formats/pronom/fmt/11> .
 ```
 
