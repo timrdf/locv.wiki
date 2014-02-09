@@ -53,7 +53,7 @@ bash-3.2$ git push
 
 ### Retrieving datasets on the server
 
-Based on the new access metadata in the repository, the Prizms server will:
+Based on the new metadata in the repository (i.e, the access.ttl files above), the Prizms server will:
 
 * recognize the access metadata, 
 * set up a new versioned dataset, 
