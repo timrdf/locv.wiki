@@ -69,18 +69,6 @@ ground_truth_2011.zip           monge_42.png
 ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
 ```
 
-`cr-droid.ttl` includes file format and zip containment metadata:
-
-```
-@prefix dcterms: <http://purl.org/dc/terms/> .
-<ground_truth_2011.zip>
-   dcterms:format <http://provenanceweb.org/formats/pronom/x-fmt/263> .
-   dcterms:hasPart <ground_truth_2011.zip/monge_42.png>;
-.
-
-<monge_42.png> dcterms:format <http://provenanceweb.org/formats/pronom/fmt/11> .
-```
-
 `source/ground_truth_2011.zip.prov.ttl` contains the provenance of downloading the zip from http://vision.mas.ecp.fr:
 
 ```
@@ -95,6 +83,27 @@ ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
    prov:atTime "2014-02-06T17:09:07+00:00"^^xsd:dateTime;
 .
 ```
+
+`cr-droid.ttl` includes file format and zip containment metadata:
+
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+<ground_truth_2011.zip>
+   dcterms:format <http://provenanceweb.org/formats/pronom/x-fmt/263> .
+   dcterms:hasPart <ground_truth_2011.zip/monge_42.png>;
+.
+
+<monge_42.png> dcterms:format <http://provenanceweb.org/formats/pronom/fmt/11> .
+```
+
+`source/monge_42.png.prov.ttl` contains the provenance of extracting `monge_42.png` from `ground_truth_2011.zip`:
+
+```
+<monge_42.png>
+   a pmlp:Information, prov:Entity;
+   prov:wasQuotedFrom <ground_truth_2011.zip>;
+```
+
 
 ### What is next?
 
