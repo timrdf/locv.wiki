@@ -51,6 +51,16 @@ bash-3.2$ git commit -m 'bms-26 metadata'
 bash-3.2$ git push
 ```
 
+### Retrieving server-sid
+
+Based on the new access metadata in the repository, the Prizms server will:
+
+* recognize the access metadata, 
+* set up a new versioned dataset, 
+* download the zip (capturing its provenance)
+* analyze the file formats of the zip and its contents,
+* extract the zip (capturing its provenance) 
+
 ### What is next?
 
 * [[Datasets]]
