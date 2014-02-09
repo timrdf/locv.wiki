@@ -3,6 +3,7 @@
 [unoconv](http://dag.wiee.rs/home-made/unoconv/) is a converter between OpenOffice.org document formats, which we can use to convert [cv-lineage.ods](https://github.com/timrdf/locv/blob/master/data/source/us/cv-lineage/version/latest/source/cv-lineage.ods) to CSV. We tried jodconverter and odt2txt, but neither was useful for our situation.
 
 ```
+$ sudo apt-get install unoconv
 $ cd data/source/us/cv-lineage/version/latest
 $ unoconv --doctype=spreadsheet --format=csv --stdout source/cv-lineage.ods 
 "originator","dataset","deriver","dataset","description"
