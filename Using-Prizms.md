@@ -109,7 +109,11 @@ ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
    prov:wasQuotedFrom <ground_truth_2011.zip>;
 ```
 
+### Publishing the dataset and its metadata, provenance
+
 All of the provenance and metadata (in RDF) gets published as the dataset with URI http://locv.tw.rpi.edu/source/vision-mas-ecp-fr/dataset/facades-benchmark-2011/version/2011-May-31
+
+[monge_42.png](http://locv.tw.rpi.edu/source/vision-mas-ecp-fr/file/facades-benchmark-2011/version/2011-May-31/source/monge_42.png)
 
 ### What is next?
 
