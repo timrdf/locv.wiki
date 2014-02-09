@@ -12,4 +12,18 @@ $ unoconv --doctype=spreadsheet --format=csv --stdout source/cv-lineage.ods
 "vision-mas-ecp-fr","facades-benchmark-2011","esat-kuleuven-be","three-layered-facade","annotations are imprecise, new annotations"
 ```
 
-Next, we use [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) to transform the CSV into RDF according to [these transformation parameters](https://github.com/timrdf/locv/blob/master/data/source/us/cv-lineage/version/e1.params.ttl). The dataset's URI is http://locv.tw.rpi.edu/source/us/dataset/cv-lineage/version/latest.
+Next, we use [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) to transform the CSV into RDF according to [these transformation parameters](https://github.com/timrdf/locv/blob/master/data/source/us/cv-lineage/version/e1.params.ttl).
+
+```
+$ cd data/source/us/cv-lineage/version/latest
+$ ../prepare.sh 
+
+---------------------------------- justify ---------------------------------------
+source/cv-lineage.ods (a conv:Unoconv_Engine applying conv:unoconv_Method) -> manual/cv-lineage.csv
+manual/cv-lineage.csv came from source/cv-lineage.ods
+source/cv-lineage.ods -> manual/cv-lineage.csv
+--------------------------------------------------------------------------------
+$ ./convert-cv-lineage.sh
+```
+
+The dataset's URI is http://locv.tw.rpi.edu/source/us/dataset/cv-lineage/version/latest.
