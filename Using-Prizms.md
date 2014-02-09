@@ -69,7 +69,7 @@ ground_truth_2011.zip           monge_42.png
 ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
 ```
 
-__cr-droid.ttl__ includes file format and zip containment metadata:
+`cr-droid.ttl` includes file format and zip containment metadata:
 
 ```
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -81,7 +81,7 @@ __cr-droid.ttl__ includes file format and zip containment metadata:
 <monge_42.png> dcterms:format <http://provenanceweb.org/formats/pronom/fmt/11> .
 ```
 
-__source/ground_truth_2011.zip.prov.ttl__ contains the provenance of downloading the zip from http://vision.mas.ecp.fr:
+`source/ground_truth_2011.zip.prov.ttl` contains the provenance of downloading the zip from http://vision.mas.ecp.fr:
 
 ```
 <ground_truth_2011.zip>
