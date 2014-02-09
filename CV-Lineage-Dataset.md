@@ -27,3 +27,23 @@ $ ./convert-cv-lineage.sh
 ```
 
 The dataset's URI is http://locv.tw.rpi.edu/source/us/dataset/cv-lineage/version/latest. http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/us/dataset/cv-lineage/version/latest shows a summary of the dataset loaded in the SPARQL endpoint.
+
+[results](http://locv.tw.rpi.edu/sparql?default-graph-uri=&query=PREFIX+foaf%3A+%3Chttp%3A%2F%2Fxmlns.com%2Ffoaf%2F0.1%2F%3E%0D%0APREFIX+dcterms%3A+%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0D%0APREFIX+prov%3A+%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fprov%23%3E%0D%0A%0D%0ASELECT+%3Fderivation+%3Foriginator+%3Fwhy+%3Frecord%0D%0AWHERE+%7B%0D%0A++GRAPH+%3Fg+%7B+%0D%0A++++%3Fderivation+%0D%0A+++++++prov%3AqualifiedDerivation+%3Frecord+.%0D%0A++++%3Frecord%0D%0A+++++++a+prov%3ADerivation%3B+%0D%0A+++++++prov%3Aentity+%3Foriginator%0D%0A++++.%0D%0A++++optional+%7B+%3Frecord+dcterms%3Adescription+%3Fwhy+%7D%0D%0A++%7D%0D%0A%7D++&format=text%2Fhtml&timeout=0&debug=on) returns [the first entry](http://locv.tw.rpi.edu/source/us/dataset/cv-lineage/vision-mas-ecp-fr/facades-benchmark-2011/esat-kuleuven-be/three-layered-facade)
+
+```
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+
+SELECT ?derivation ?originator ?why ?record
+WHERE {
+  GRAPH ?g { 
+    ?derivation 
+       prov:qualifiedDerivation ?record .
+    ?record
+       a prov:Derivation; 
+       prov:entity ?originator
+    .
+    optional { ?record dcterms:description ?why }
+  }
+}  
+```
