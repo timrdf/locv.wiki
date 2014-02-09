@@ -51,7 +51,7 @@ bash-3.2$ git commit -m 'bms-26 metadata'
 bash-3.2$ git push
 ```
 
-### Retrieving server-sid
+### Retrieving datasets on the server
 
 Based on the new access metadata in the repository, the Prizms server will:
 
