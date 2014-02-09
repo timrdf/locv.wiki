@@ -26,4 +26,4 @@ source/cv-lineage.ods -> manual/cv-lineage.csv
 $ ./convert-cv-lineage.sh
 ```
 
-The dataset's URI is http://locv.tw.rpi.edu/source/us/dataset/cv-lineage/version/latest.
+The dataset's URI is http://locv.tw.rpi.edu/source/us/dataset/cv-lineage/version/latest. http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/us/dataset/cv-lineage/version/latest shows a summary of the dataset loaded in the SPARQL endpoint.
