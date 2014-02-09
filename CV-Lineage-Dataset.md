@@ -1,6 +1,6 @@
 ### RDF Representation
 
-[unoconv](http://dag.wiee.rs/home-made/unoconv/) is a converter between OpenOffice.org document formats. We use it to convert [cv-lineage.ods](https://github.com/timrdf/locv/blob/master/data/source/us/cv-lineage/version/latest/source/cv-lineage.ods) to CSV. We tried *jodconverter* and *odt2txt*, but neither was useful for our situation.
+We use [csv2rdf4lod](https://github.com/timrdf/csv2rdf4lod-automation/wiki) to represent the CV Lineage dataset with the Resource Description Framework (RDF). First, [unoconv](http://dag.wiee.rs/home-made/unoconv/) is a converter between OpenOffice.org document formats. We use it to convert [cv-lineage.ods](https://github.com/timrdf/locv/blob/master/data/source/us/cv-lineage/version/latest/source/cv-lineage.ods) to CSV. We tried *jodconverter* and *odt2txt*, but neither was useful for our situation.
 
 ```
 $ sudo apt-get install unoconv
