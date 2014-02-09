@@ -69,7 +69,7 @@ ground_truth_2011.zip           monge_42.png
 ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
 ```
 
-cr-droid.ttl includes:
+cr-droid.ttl includes file format and zip containment metadata:
 
 ```
 @prefix dcterms: <http://purl.org/dc/terms/> .
@@ -79,6 +79,21 @@ cr-droid.ttl includes:
 .
 
 <monge_42.png> dcterms:format <http://provenanceweb.org/formats/pronom/fmt/11> .
+```
+
+source/ground_truth_2011.zip.prov.ttl contains the provenance of downloading the zip from http://vision.mas.ecp.fr:
+
+```
+<ground_truth_2011.zip>
+   a nfo:FileDataObject, prov:Entity, pmlp:Information;
+   prov:wasQuotedFrom      <http://vision.mas.ecp.fr/Personnel/teboul/files/ground_truth_2011.zip>;
+   prov:qualifiedQuotation <quotation_7077d5c3-6c21-45c5-8533-d32d8678b7b3>;
+.
+<quotation_7077d5c3-6c21-45c5-8533-d32d8678b7b3>
+   a prov:Quotation;
+   prov:entity <http://vision.mas.ecp.fr/Personnel/teboul/files/ground_truth_2011.zip>;
+   prov:atTime "2014-02-06T17:09:07+00:00"^^xsd:dateTime;
+.
 ```
 
 ### What is next?
