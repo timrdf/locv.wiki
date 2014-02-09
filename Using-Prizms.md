@@ -69,7 +69,17 @@ ground_truth_2011.zip           monge_42.png
 ground_truth_2011.zip.prov.ttl  monge_42.png.prov.ttl
 ```
 
+cr-droid.ttl includes:
 
+```
+@prefix dcterms: <http://purl.org/dc/terms/> .
+<ground_truth_2011.zip>
+   dcterms:format <http://provenanceweb.org/formats/pronom/x-fmt/263> .
+   dcterms:hasPart <ground_truth_2011.zip/monge_42.png>;
+.
+
+<monge_42.png> dcterms:format <http://provenanceweb.org/formats/pronom/fmt/11> .
+```
 
 ### What is next?
 
