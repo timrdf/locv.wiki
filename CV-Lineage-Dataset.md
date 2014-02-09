@@ -1,0 +1,1 @@
+odt2txt - simple converter from OpenDocument Text to plain text
