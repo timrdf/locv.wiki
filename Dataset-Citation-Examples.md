@@ -24,13 +24,13 @@
 
 **STUDD**
 
-* Title: "K-Means(7): Is it the bawm?"
+* Title: *K-Means(7): Is it the bawm?*
     * associated paper citation
     * Uses Approach: K-Means
     * Evaluates against `Hopkins 155`
     * Uses Measure: F-1 Measure
 
-* Title: "K-Means(7): It's not a fading fad"
+* Title: *K-Means(7): It's not a fading fad*
     * associated paper citation
     * Uses Approach: K-Means
     * Evaluates against `Hopkins 155`
