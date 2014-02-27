@@ -24,11 +24,19 @@
 
 **STUDD**
 
-* Title: *K-Means(7): Is it the bawm?*
-    * associated paper citation
-    * Uses Approach: K-Means
-    * Evaluates against `Hopkins 155`
-    * Uses Measure: F-1 Measure
+**Object Segmentation by Long Term Analysis of Point Trajectories**
+* identifier `brox2010eccv`
+* [paper](http://lmb.informatik.uni-freiburg.de/Publications/2010/Bro10c/brox_eccv10.pdf)
+* Evaluates against `BMS-26`
+* New evaluation measures
+   * `density`
+   * `overall clustering error`
+   * `average clustering error`
+   * `over-segmentation error`
+* Compares against
+   * `vidal2003cvpr`
+   * `yan2006eccv`
+   * `rao2008cvpr`
 
 * Title: *K-Means(7): It's not a fading fad*
     * associated paper citation
