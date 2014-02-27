@@ -1,0 +1,21 @@
+**Hopkins 155 dataset**
+* originator
+* [homepage](http://www.vision.jhu.edu/data/hopkins155)
+* [dataset](http://www.vision.jhu.edu/downloads_4_16_13_NoLogin/fetchdata.php?id=1)
+* [associated paper citation](http://www.cis.jhu.edu/~rvidal/publications/cvpr07-benchmark.pdf)
+
+**BMS-26 dataset**
+* derives Hopkins 155
+* [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html)
+* [dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg_dataset.zip)
+* [associated paper citation](http://lmb.informatik.uni-freiburg.de/people/brox/pub/brox_eccv10.pdf)
+
+**FBMS-59 dataset**
+* derives BMS-26
+* [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html)
+* [training dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Trainingset.tar.gz)
+* [test dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Testset.tar.gz)
+* [evaluation software](http://lmb.informatik.uni-freiburg.de/resources/datasets/fbms/pami2013_MoSeg_eval.tar.gz)
+* [associated paper citation](http://lmb.informatik.uni-freiburg.de/people/ochs/pub/ochs_pami2013.pdf)
+
+And here will go the paper citations to each of these...
