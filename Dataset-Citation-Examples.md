@@ -37,3 +37,7 @@
     * Uses Measure: F-1 Measure
 
 MORE that evaluate against BMS-26 and FBMS-59.
+
+### See also
+
+Some pointers to [Data Citation](https://github.com/timrdf/prizms/wiki/Data-Citation).
