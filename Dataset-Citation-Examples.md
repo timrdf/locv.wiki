@@ -1,3 +1,5 @@
+###  Motion Segmentation Datasets
+
 **Hopkins 155 dataset**
 * originator
 * [homepage](http://www.vision.jhu.edu/data/hopkins155)
@@ -18,4 +20,6 @@
 * [evaluation software](http://lmb.informatik.uni-freiburg.de/resources/datasets/fbms/pami2013_MoSeg_eval.tar.gz)
 * [associated paper citation](http://lmb.informatik.uni-freiburg.de/people/ochs/pub/ochs_pami2013.pdf)
 
-And here will go the paper citations to each of these...
+### Papers using Datasets
+
+** STUDD
