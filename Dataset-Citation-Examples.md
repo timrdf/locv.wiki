@@ -5,7 +5,7 @@
 * [homepage](http://www.vision.jhu.edu/data/hopkins155)
 * [dataset](http://www.vision.jhu.edu/downloads_4_16_13_NoLogin/fetchdata.php?id=1)
 * [associated paper citation](http://www.cis.jhu.edu/~rvidal/publications/cvpr07-benchmark.pdf)
-* [LOCV URI](http://locv.tw.rpi.edu/source/vision-jhu-edu/dataset/hopkins-155/version/2014-Feb-28), [Named Graph view](http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/vision-jhu-edu/dataset/hopkins-155/version/2014-Feb-28), [cached zip](http://locv.tw.rpi.edu/source/vision-jhu-edu/file/hopkins-155/version/2014-Feb-28/source/)
+* [locv URI](http://locv.tw.rpi.edu/source/vision-jhu-edu/dataset/hopkins-155/version/2014-Feb-28), [named graph view](http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/vision-jhu-edu/dataset/hopkins-155/version/2014-Feb-28), [cached zip](http://locv.tw.rpi.edu/source/vision-jhu-edu/file/hopkins-155/version/2014-Feb-28/source/)
 
 #### [BMS-26 dataset](https://github.com/timrdf/locv/tree/master/data/source/lmb-informatik-uni-freiburg-de/bms-26) ([surrogate](https://github.com/timrdf/locv/tree/master/data/source/lmb-informatik-uni-freiburg-de/bms-26-surrogate))
 * derives from [Hopkins 155](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-hopkins-155-dataset)
