@@ -41,6 +41,8 @@
    * `yan2006eccv`
    * `rao2008cvpr`
 * [locv URI](http://locv.tw.rpi.edu/source/eecs-berkeley-edu/dataset/paper-brox2010eccv-surrogate/version/2014-Feb-28), [named graph view](http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/eecs-berkeley-edu/dataset/paper-brox2010eccv-surrogate/version/2014-Feb-28), need to make [cached moseg_dataset.zip](http://locv.tw.rpi.edu/source/eecs-berkeley-edu/file/paper-brox2010eccv-surrogate/version/2014-Feb-28/source/moseg_dataset.zip) and [paper](http://locv.tw.rpi.edu/source/eecs-berkeley-edu/file/paper-brox2010eccv-surrogate/version/2014-Feb-28/manual/brox_eccv10.pdf) more obvious.
+    * TODO: needs to pingback to [moseg_dataset.zip](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/file/bms-26-surrogate/version/2014-Feb-28/manual/moseg_dataset.zip).
+    * TODO: needs to offer [pingback](http://www.w3.org/TR/prov-aq/#provenance-pingback) and [has_provenance](http://www.w3.org/TR/prov-aq/#resource-accessed-by-http) HTTP Link headers.
 
 ### See also
 
