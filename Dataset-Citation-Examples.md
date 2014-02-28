@@ -16,11 +16,7 @@
 
 #### FBMS-59 dataset
 * derives from [BMS-26](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-bms-26-dataset)
-* [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html)
-* [training dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Trainingset.tar.gz)
-* [test dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Testset.tar.gz)
-* [evaluation software](http://lmb.informatik.uni-freiburg.de/resources/datasets/fbms/pami2013_MoSeg_eval.tar.gz)
-* [associated paper citation](http://lmb.informatik.uni-freiburg.de/people/ochs/pub/ochs_pami2013.pdf)
+* [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html) ([training dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Trainingset.tar.gz), [test dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Testset.tar.gz), [evaluation software](http://lmb.informatik.uni-freiburg.de/resources/datasets/fbms/pami2013_MoSeg_eval.tar.gz)), [paper](http://lmb.informatik.uni-freiburg.de/people/ochs/pub/ochs_pami2013.pdf)
 
 ### Papers using Datasets
 
