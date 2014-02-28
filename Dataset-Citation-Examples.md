@@ -24,7 +24,8 @@
 
 **STUDD**
 
-**Object Segmentation by Long Term Analysis of Point Trajectories**
+#### [Object Segmentation by Long Term Analysis of Point Trajectories](https://github.com/timrdf/locv/tree/master/data/source/eecs-berkeley-edu/paper-brox2010eccv)
+
 * identifier `brox2010eccv`
 * [paper](http://lmb.informatik.uni-freiburg.de/Publications/2010/Bro10c/brox_eccv10.pdf)
 * Evaluates against [BMS-26](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-bms-26-dataset-surrogate)
