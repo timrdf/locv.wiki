@@ -39,12 +39,6 @@
    * `yan2006eccv`
    * `rao2008cvpr`
 
-* Title: *K-Means(7): It's not a fading fad*
-    * associated paper citation
-    * Uses Approach: K-Means
-    * Evaluates against `Hopkins 155`
-    * Uses Measure: F-1 Measure
-
 MORE that evaluate against BMS-26 and FBMS-59.
 
 ### See also
