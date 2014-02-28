@@ -14,7 +14,7 @@
 * [locv URI](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/dataset/bms-26-surrogate/version/2014-Feb-28), [named graph view](http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/dataset/bms-26-surrogate/version/2014-Feb-28), need to make [hopkins 155 zip](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/file/bms-26-surrogate/version/2014-Feb-28/source/Hopkins155.zip), [result zip](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/file/bms-26-surrogate/version/2014-Feb-28/manual/moseg_dataset.zip), and [paper](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/file/bms-26-surrogate/version/2014-Feb-28/manual/brox_eccv10.pdf) more obvious...
     * TODO: needs to pingback to Hopkins155.zip.
 
-#### FBMS-59 dataset
+#### [FBMS-59 dataset](https://github.com/timrdf/locv/tree/master/data/source/lmb-informatik-uni-freiburg-de/fbms-59) ([surrogate](https://github.com/timrdf/locv/tree/master/data/source/lmb-informatik-uni-freiburg-de/fbms-59-surrogate))
 * derives from [BMS-26](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-bms-26-dataset)
 * [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html) ([training dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Trainingset.tar.gz), [test dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Testset.tar.gz), [evaluation software](http://lmb.informatik.uni-freiburg.de/resources/datasets/fbms/pami2013_MoSeg_eval.tar.gz)), [paper](http://lmb.informatik.uni-freiburg.de/people/ochs/pub/ochs_pami2013.pdf)
 
