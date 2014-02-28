@@ -40,6 +40,7 @@
    * `vidal2003cvpr`
    * `yan2006eccv`
    * `rao2008cvpr`
+* [locv URI](http://locv.tw.rpi.edu/source/eecs-berkeley-edu/dataset/paper-brox2010eccv-surrogate/version/2014-Feb-28), [named graph view](http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/eecs-berkeley-edu/dataset/paper-brox2010eccv-surrogate/version/2014-Feb-28), need to make [cached moseg_dataset.zip](http://locv.tw.rpi.edu/source/eecs-berkeley-edu/file/paper-brox2010eccv-surrogate/version/2014-Feb-28/source/moseg_dataset.zip) and [paper](http://locv.tw.rpi.edu/source/eecs-berkeley-edu/file/paper-brox2010eccv-surrogate/version/2014-Feb-28/manual/brox_eccv10.pdf) more obvious.
 
 MORE that evaluate against BMS-26 and FBMS-59.
 
