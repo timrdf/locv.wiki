@@ -13,7 +13,7 @@
 * [associated paper citation](http://lmb.informatik.uni-freiburg.de/people/brox/pub/brox_eccv10.pdf)
 
 #### FBMS-59 dataset
-* derives BMS-26
+* derives from [BMS-26](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-bms-26-dataset)
 * [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html)
 * [training dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Trainingset.tar.gz)
 * [test dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/FBMS_Testset.tar.gz)
