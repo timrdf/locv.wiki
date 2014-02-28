@@ -7,7 +7,7 @@
 * [associated paper citation](http://www.cis.jhu.edu/~rvidal/publications/cvpr07-benchmark.pdf)
 
 #### [BMS-26 dataset](https://github.com/timrdf/locv/tree/master/data/source/lmb-informatik-uni-freiburg-de/bms-26)
-* derives [Hopkins 155](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-hopkins-155-dataset)
+* derives from [Hopkins 155](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-hopkins-155-dataset)
 * [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html)
 * [dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg_dataset.zip)
 * [associated paper citation](http://lmb.informatik.uni-freiburg.de/people/brox/pub/brox_eccv10.pdf)
