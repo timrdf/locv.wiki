@@ -9,6 +9,7 @@
 * derives from [Hopkins 155](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-hopkins-155-dataset)
 * [homepage](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg.en.html), [dataset](http://lmb.informatik.uni-freiburg.de/resources/datasets/moseg_dataset.zip), [paper](http://lmb.informatik.uni-freiburg.de/people/brox/pub/brox_eccv10.pdf)
 * [locv URI](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/dataset/bms-26-surrogate/version/2014-Feb-28), [named graph view](http://locv.tw.rpi.edu/graph/http/locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/dataset/bms-26-surrogate/version/2014-Feb-28), need to make [hopkins 155 zip](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/file/bms-26-surrogate/version/2014-Feb-28/source/Hopkins155.zip), [result zip](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/file/bms-26-surrogate/version/2014-Feb-28/manual/moseg_dataset.zip), and [paper](http://locv.tw.rpi.edu/source/lmb-informatik-uni-freiburg-de/file/bms-26-surrogate/version/2014-Feb-28/manual/brox_eccv10.pdf) more obvious...
+    * TODO: needs to pingback to Hopkins155.zip.
 
 #### FBMS-59 dataset
 * derives from [BMS-26](https://github.com/timrdf/locv/wiki/Dataset-Citation-Examples#wiki-bms-26-dataset)
