@@ -1,1 +1,2 @@
 * [Magliacane 2013](http://ceur-ws.org/Vol-994/sepublica2013-complete.pdf#page=39) surveys existing test dataset corpora with an eye to repurposing them for approaches to "Reconstructing provenance".
+* [sepublica](http://sepublica.mywikipaper.org/drupal/)
