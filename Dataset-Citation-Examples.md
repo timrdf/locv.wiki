@@ -1,5 +1,7 @@
 ###  Motion Segmentation Datasets
 
+"surrogate" datasets parallel their main alternative, but pretend to actually derive themselves from the upstream dataset. The non-surrogate specifies the retrieval URL of the actual site; the surrogate specifies the retrieval URL of the upstream file.
+
 #### [Hopkins 155 dataset](https://github.com/timrdf/locv/tree/master/data/source/vision-jhu-edu/hopkins-155)
 * originator
 * [homepage](http://www.vision.jhu.edu/data/hopkins155), [dataset](http://www.vision.jhu.edu/downloads_4_16_13_NoLogin/fetchdata.php?id=1), [paper](http://www.cis.jhu.edu/~rvidal/publications/cvpr07-benchmark.pdf)
