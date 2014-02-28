@@ -1,10 +1,10 @@
 ###  Motion Segmentation Datasets
 
-**Hopkins 155 dataset**
-* originator
-* [homepage](http://www.vision.jhu.edu/data/hopkins155)
-* [dataset](http://www.vision.jhu.edu/downloads_4_16_13_NoLogin/fetchdata.php?id=1)
-* [associated paper citation](http://www.cis.jhu.edu/~rvidal/publications/cvpr07-benchmark.pdf)
+* [Hopkins 155 dataset](https://github.com/timrdf/locv/tree/master/data/source/vision-jhu-edu/hopkins-155)
+    * originator
+    * [homepage](http://www.vision.jhu.edu/data/hopkins155)
+    * [dataset](http://www.vision.jhu.edu/downloads_4_16_13_NoLogin/fetchdata.php?id=1)
+    * [associated paper citation](http://www.cis.jhu.edu/~rvidal/publications/cvpr07-benchmark.pdf)
 
 **BMS-26 dataset**
 * derives Hopkins 155
