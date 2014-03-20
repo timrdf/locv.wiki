@@ -10,4 +10,6 @@ http://academic.research.microsoft.com/About/Help.htm
 * All our APIs come with the standard 200 queries per minute.
 * Each API call returns only 100 items per call.
 
+The dataset is "available" from https://datamarket.azure.com/dataset/mrc/microsoftacademic
+
 [A Comparison of Article Search APIs via Blinded Experiment and Developer Review](http://journal.code4lib.org/articles/7738)
