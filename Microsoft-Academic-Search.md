@@ -4,6 +4,8 @@ Pull the citation network from:
 * [ICCV](http://academic.research.microsoft.com/Conference/20/iccv-international-conference-on-computer-vision)
 * [ECCV](http://academic.research.microsoft.com/Conference/657/eccv-european-conference-on-computer-vision)
 
+ISWC: 360
+
 [API User Manual](http://academic.research.microsoft.com/about/Microsoft%20Academic%20Search%20API%20User%20Manual.pdf)
 
 http://academic.research.microsoft.com/About/Help.htm
