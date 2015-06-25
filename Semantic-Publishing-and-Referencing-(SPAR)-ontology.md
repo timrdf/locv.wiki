@@ -5,7 +5,7 @@
 
 http://www.essepuntato.it/lode/http://purl.org/spar/c4o
 
-[CVPR 2015 open access listing](http://www.cv-foundation.org/openaccess/CVPR2015.py) provides the bibtex (hidden in HTML behind Javascript...)
+We'll use an example from the [CVPR 2015 open access listing](http://www.cv-foundation.org/openaccess/CVPR2015.py) provides the bibtex (hidden in HTML behind Javascript...) (see also [[cv foundation]])
 
 The following narrative in [Unconstrained 3D Face Reconstruction](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Roth_Unconstrained_3D_Face_2015_CVPR_paper.pdf) cites reference `[6]`:
 
