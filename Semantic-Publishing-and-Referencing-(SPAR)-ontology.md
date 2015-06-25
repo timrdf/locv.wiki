@@ -1,2 +1,26 @@
 * http://sempublishing.sourceforge.net/ provides a great overview.
 * http://tw.rpi.edu/web/inside/ideas/SPAREvaluation has some of our ancient notes.
+
+## C4O
+
+http://www.essepuntato.it/lode/http://purl.org/spar/c4o
+
+[Unconstrained 3D Face Reconstruction](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Roth_Unconstrained_3D_Face_2015_CVPR_paper.pdf)
+
+```
+The majority of reconstruction algorithms
+take a point cloud as their input, including methods with
+surface-smoothness priors (e.g., tangent planes [17], moving least squares [1], 
+radial basis function [10], Poisson
+surface reconstruction [22]), visibility-based methods [11],
+data-driven methods [29], etc. More details on the topic are
+in the state of the art report [6]. One of the most widely
+used methods is the Poisson surface reconstruction [22] due                                                                                                                                   
+largely to its efﬁciency and reliability.
+```
+
+```
+[6] M. Berger, A. Tagliasacchi, L. Seversky, P. Alliez, J. Levine,
+A. Sharf, and C. Silva. State of the Art in Surface Reconstruction from Point Clouds. EUROGRAPHICS star reports,
+1(1):161–185, Apr. 2014. 2
+```
