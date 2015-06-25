@@ -5,9 +5,7 @@
 
 http://www.essepuntato.it/lode/http://purl.org/spar/c4o
 
-[Unconstrained 3D Face Reconstruction](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Roth_Unconstrained_3D_Face_2015_CVPR_paper.pdf)
-
-The following narrative cites reference `[6]`:
+The following narrative in [Unconstrained 3D Face Reconstruction](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Roth_Unconstrained_3D_Face_2015_CVPR_paper.pdf) cites reference `[6]`:
 
 ```
 The majority of reconstruction algorithms
