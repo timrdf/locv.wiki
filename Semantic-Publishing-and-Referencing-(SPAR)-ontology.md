@@ -21,6 +21,6 @@ largely to its efﬁciency and reliability.
 
 ```
 [6] M. Berger, A. Tagliasacchi, L. Seversky, P. Alliez, J. Levine,
-A. Sharf, and C. Silva. State of the Art in Surface Reconstruction from Point Clouds. EUROGRAPHICS star reports,
-1(1):161–185, Apr. 2014. 2
+A. Sharf, and C. Silva. State of the Art in Surface Reconstruction from Point Clouds.
+EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 ```
