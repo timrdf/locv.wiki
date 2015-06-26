@@ -37,7 +37,6 @@ Latest version of the stub example below is at [c4o-example.ttl](https://github.
 @prefix biro: <http://purl.org/spar/biro/> .
 @prefix c4o:  <http://purl.org/spar/c4o/> .
 
-
 </in-text-ref/6>
    prov:value "[6]";
    a prv:Immutable,
