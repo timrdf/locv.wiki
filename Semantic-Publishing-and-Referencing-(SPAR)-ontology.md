@@ -21,6 +21,8 @@ used methods is the Poisson surface reconstruction [22] due
 largely to its efﬁciency and reliability.
 ```
 
+In the references section, `[6]` is elaborated:
+
 ```
 [6] M. Berger, A. Tagliasacchi, L. Seversky, P. Alliez, J. Levine,
 A. Sharf, and C. Silva. State of the Art in Surface Reconstruction from Point Clouds.
