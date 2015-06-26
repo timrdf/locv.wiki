@@ -58,3 +58,17 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014.""";
    a frbr:Endeavor;
 .
 ```
+
+```
+curl -H "Accept: text/turtle" -L http://dx.doi.org/10.2312/egst.20141040
+<http://dx.doi.org/10.2312/egst.20141040>
+      <http://purl.org/dc/terms/creator>
+              "Silva, Claudio T." , "Seversky, Lee M." , "Berger, Matthew" , "Alliez, Pierre" , "Levine, Joshua A." , "Sharf, Andrei" , "Tagliasacchi, Andrea" ;
+      <http://purl.org/dc/terms/date> "2014" ;
+      <http://purl.org/dc/terms/identifier> "10.2312/egst.20141040" ;
+      <http://purl.org/dc/terms/publisher> "The Eurographics Association" ;
+      <http://purl.org/dc/terms/title>
+              "State of the Art in Surface Reconstruction from Point Clouds" ;
+      <http://www.w3.org/2002/07/owl#sameAs>
+              "info:doi/10.2312/egst.20141040" , "doi:10.2312/egst.20141040" .
+```
