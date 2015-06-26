@@ -27,6 +27,8 @@ A. Sharf, and C. Silva. State of the Art in Surface Reconstruction from Point Cl
 EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 ```
 
+Latest version of the stub example below is at [c4o-example.ttl](https://github.com/timrdf/locv/blob/master/data/source/cv-foundation-org/openaccess/version/wget/manual/c4o-example.ttl).
+
 ```
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix frbr: <http://purl.org/vocab/frbr/core#> .
