@@ -35,6 +35,7 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 @prefix biro: <http://purl.org/spar/biro/> .
 @prefix c4o:  <http://purl.org/spar/c4o/> .
 
+
 </in-text-ref/6>
    prov:value "[6]";
    a prv:Immutable,
