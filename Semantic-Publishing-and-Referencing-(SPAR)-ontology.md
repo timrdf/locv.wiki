@@ -28,8 +28,10 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 ```
 
 ```
+@prefix c4o: <http://purl.org/spar/c4o/> .
+
 </reference/6>
-   a [c4o:InTextReferencePointer](http://www.essepuntato.it/lode/http://purl.org/spar/c4o#d4e357)
+   a c4o:InTextReferencePointer
    prov:value "[6]";
 .
 ```
