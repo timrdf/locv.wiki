@@ -28,9 +28,10 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 ```
 
 ```
-@prefix prv: <http://purl.org/net/provenance/ns#>.
-@prefix nif: <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#>.
-@prefix c4o: <http://purl.org/spar/c4o/> .
+@prefix prv:  <http://purl.org/net/provenance/ns#> .
+@prefix nif:  <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
+@prefix biro: <http://purl.org/spar/biro/> .
+@prefix c4o:  <http://purl.org/spar/c4o/> .
 
 </in-text-ref/6>
    a prv:Immutable, nif:String, c4o:InTextReferencePointer;
