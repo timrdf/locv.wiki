@@ -41,6 +41,8 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 
 </reference/6>
    a biro:BibliographicReference;
-   dcterms:description "State of the Art in Surface Reconstruction from Point Clouds. EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014";
+   dcterms:description """M. Berger, A. Tagliasacchi, L. Seversky, P. Alliez, J. Levine, A. Sharf, and C. Silva.
+State of the Art in Surface Reconstruction from Point Clouds.
+EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014.""";
 .
 ```
