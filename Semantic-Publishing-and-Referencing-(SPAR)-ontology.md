@@ -29,7 +29,10 @@ A. Sharf, and C. Silva. State of the Art in Surface Reconstruction from Point Cl
 EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 ```
 
-Latest version of the stub example below is at [c4o-example.ttl](https://github.com/timrdf/locv/blob/master/data/source/cv-foundation-org/openaccess/version/wget/manual/c4o-example.ttl).
+The centerpiece of the model is the string “[6]”, which URI ending in <in-text-ref/6>.
+That c4o:denotes a bibliographic reference with URI <reference/6> that in turn is a forbear:realizationOf a DOI-frienldy URI.
+The string “[6]” is also part of a full sentence, which in turn is preceded and followed by sentences.
+(Latest version of the stub example below is at [c4o-example.ttl](https://github.com/timrdf/locv/blob/master/data/source/cv-foundation-org/openaccess/version/wget/manual/c4o-example.ttl).)
 
 ```
 @prefix prov: <http://www.w3.org/ns/prov#> .
