@@ -28,6 +28,8 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 ```
 
 ```
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix frbr: <http://purl.org/vocab/frbr/core#> .
 @prefix prv:  <http://purl.org/net/provenance/ns#> .
 @prefix nif:  <http://persistence.uni-leipzig.org/nlp2rdf/ontologies/nif-core#> .
 @prefix biro: <http://purl.org/spar/biro/> .
@@ -40,7 +42,7 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014. 2
 .
 
 </reference/6>
-   a biro:BibliographicReference;
+   a biro:BibliographicReference, frbr:Expression;
    dcterms:identifier """M. Berger, A. Tagliasacchi, L. Seversky, P. Alliez, J. Levine, A. Sharf, and C. Silva.
 State of the Art in Surface Reconstruction from Point Clouds.
 EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014.""";
