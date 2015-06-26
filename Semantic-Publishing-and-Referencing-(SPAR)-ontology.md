@@ -61,8 +61,11 @@ EUROGRAPHICS star reports, 1(1):161–185, Apr. 2014.""";
 .
 ```
 
+Some Linked Data about the cited publication already exists:
+
 ```
 curl -H "Accept: text/turtle" -L http://dx.doi.org/10.2312/egst.20141040
+
 <http://dx.doi.org/10.2312/egst.20141040>
       <http://purl.org/dc/terms/creator>
               "Silva, Claudio T." , "Seversky, Lee M." , "Berger, Matthew" , "Alliez, Pierre" , "Levine, Joshua A." , "Sharf, Andrei" , "Tagliasacchi, Andrea" ;
