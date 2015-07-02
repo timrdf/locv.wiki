@@ -250,4 +250,234 @@ The most cited publication that we have a PDF for: `mas:39261415` (in `automatic
 
 ### (2/3) Citation of publication listing
 
+from `automatic/cvpr/citations/50919688/citations_00000.json`
+
+```
+{
+                    "Abstract": "D face scans have been widely used for face modeling and face analysis. Due to the fact that face scans provide variable point clouds across frames, they may not capture complete facial data or miss point-to-point correspondences across various facial scans, thus causing difficulties to use such data for analysis. This paper presents an efficient approach to represent facial shapes", 
+                    "Author": [
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Yanhui", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 53644902, 
+                            "LastName": "Huang", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }, 
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Xing", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 1370505, 
+                            "LastName": "Zhang", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }, 
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Yangyu", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 12626810, 
+                            "LastName": "Fan", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }, 
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Lijun", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 3357910, 
+                            "LastName": "Yin", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }, 
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Lee", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 6145810, 
+                            "LastName": "Seversky", 
+                            "MiddleName": "M.", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }, 
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Tao", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 11558388, 
+                            "LastName": "Lei", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }, 
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Weijun", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 34061877, 
+                            "LastName": "Dong", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }
+                    ], 
+                    "CitationContext": [], 
+                    "CitationCount": 0, 
+                    "Conference": {
+                        "CFP": null, 
+                        "CitationCount": 0, 
+                        "EndYear": 0, 
+                        "FullName": "IEEE International Conference on Automatic Face and Gesture Recognition", 
+                        "HomepageURL": null, 
+                        "ID": 699, 
+                        "PublicationCount": 0, 
+                        "ResearchInterestDomain": null, 
+                        "ShortName": "FGR", 
+                        "StartYear": 0, 
+                        "__type": "Conference:http://research.microsoft.com"
+                    }, 
+                    "DOI": "10.1109/FG.2011.5771436", 
+                    "FullVersionURL": [
+                        "http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=05771436", 
+                        "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436", 
+                        "http://dx.doi.org/10.1109/FG.2011.5771436", 
+                        "http://www.informatik.uni-trier.de/~ley/db/conf/fgr/fg2011.html#HuangZFYSLD11"
+                    ], 
+                    "ID": 39263731, 
+                    "Journal": null, 
+                    "Keyword": [
+                        {
+                            "CitationCount": 0, 
+                            "ID": 60, 
+                            "Name": "3d model", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 13570, 
+                            "Name": "Face Modeling", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 13584, 
+                            "Name": "Facial Expression Analysis", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 13585, 
+                            "Name": "Facial Expression Recognition", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 16129, 
+                            "Name": "Generic Model", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 18720, 
+                            "Name": "Hybrid Approach", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 31547, 
+                            "Name": "Point Cloud", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 38775, 
+                            "Name": "Solid Modeling", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 40897, 
+                            "Name": "Surface Reconstruction", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 41982, 
+                            "Name": "Three Dimensional", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 66526, 
+                            "Name": "Point To Point", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }
+                    ], 
+                    "ReferenceCount": 27, 
+                    "Title": "Reshaping 3D facial scans for facial appearance modeling and 3D facial expression analysis", 
+                    "Type": 1, 
+                    "Year": 2011, 
+                    "__type": "Publication:http://research.microsoft.com"
+                }
+```
+
 ### (3/3) Publication listing's references
