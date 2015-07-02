@@ -481,3 +481,132 @@ from `automatic/cvpr/citations/50919688/citations_00000.json`
 ```
 
 ### (3/3) Publication listing's references
+
+from `automatic/cvpr/references/50919688/references_00000.json`
+
+```
+{
+                    "Abstract": "This paper presents a completely automated facial action and facial expression recognition system using 2D+3D images recorded in real-time by a structured light sensor. It is based on local feature tracking and rule-based classification of geometric, appearance and surface curvature measurements. Several experiments conducted under relatively non-controlled conditions demonstrate the accuracy and robustness of the approach.", 
+                    "Author": [
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Filareti", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 3424706, 
+                            "LastName": "Tsalakanidou", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }, 
+                        {
+                            "Affiliation": null, 
+                            "CitationCount": 0, 
+                            "DisplayPhotoURL": null, 
+                            "FirstName": "Sotiris", 
+                            "GIndex": 0, 
+                            "HIndex": 0, 
+                            "HomepageURL": null, 
+                            "ID": 746641, 
+                            "LastName": "Malassiotis", 
+                            "MiddleName": "", 
+                            "NativeName": null, 
+                            "PublicationCount": 0, 
+                            "ResearchInterestDomain": null, 
+                            "__type": "Author:http://research.microsoft.com"
+                        }
+                    ], 
+                    "CitationContext": [], 
+                    "CitationCount": 7, 
+                    "Conference": null, 
+                    "DOI": "10.1016/j.patcog.2009.12.009", 
+                    "FullVersionURL": [
+                        "http://linkinghub.elsevier.com/retrieve/pii/S0031320309004786", 
+                        "http://www.sciencedirect.com/science/article/pii/S0031320309004786", 
+                        "http://dx.doi.org/10.1016/j.patcog.2009.12.009", 
+                        "http://www.informatik.uni-trier.de/~ley/db/journals/pr/pr43.html#TsalakanidouM10"
+                    ], 
+                    "ID": 13317894, 
+                    "Journal": {
+                        "CitationCount": 0, 
+                        "EndYear": 0, 
+                        "FullName": "Pattern Recognition", 
+                        "HomepageURL": null, 
+                        "ID": 418, 
+                        "ISSN": null, 
+                        "PublicationCount": 0, 
+                        "ResearchInterestDomain": null, 
+                        "ShortName": "PR", 
+                        "StartYear": 0, 
+                        "__type": "Journal:http://research.microsoft.com"
+                    }, 
+                    "Keyword": [
+                        {
+                            "CitationCount": 0, 
+                            "ID": 13576, 
+                            "Name": "Face Tracking", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 13583, 
+                            "Name": "Facial Expression", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 13585, 
+                            "Name": "Facial Expression Recognition", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 23223, 
+                            "Name": "Local Features", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 40486, 
+                            "Name": "Structured Light", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 47580, 
+                            "Name": "Action Unit", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 67078, 
+                            "Name": "Rule Based", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }, 
+                        {
+                            "CitationCount": 0, 
+                            "ID": 68078, 
+                            "Name": "Real Time", 
+                            "PublicationCount": 0, 
+                            "__type": "Keyword:http://research.microsoft.com"
+                        }
+                    ], 
+                    "ReferenceCount": 12, 
+                    "Title": "Real-time 2D+3D facial action and expression recognition", 
+                    "Type": 1, 
+                    "Year": 2010, 
+                    "__type": "Publication:http://research.microsoft.com"
+                }
+```
