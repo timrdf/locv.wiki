@@ -44,6 +44,9 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 
 cvpr_00007.json 9320:9450
 
+* `http://dx.doi.org/10.1109/CVPRW.2010.5543263` via google / ieeexplorer
+* `................./10.1109/CVPRW.2010.5543263` via the json
+
 ```
  9320                 {
  9321                     "Abstract": "In human facial behavioral analysis, Action Unit (AU) coding is a powerful instrument to cope with the diversity of facial expressions. Almost all of the work in the lite
