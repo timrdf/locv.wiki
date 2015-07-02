@@ -38,6 +38,6 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 
 [A Comparison of Article Search APIs via Blinded Experiment and Developer Review](http://journal.code4lib.org/articles/7738)
 
-### Datas overlap with [[cv foundation]].
+### Datas overlap with cv-foundation.org
 
 [[cv foundation]] contains information about CVPR 2013-2015 and ICCV 2013. What does MAS have?
