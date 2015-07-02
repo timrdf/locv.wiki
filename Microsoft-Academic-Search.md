@@ -45,7 +45,8 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 * That leaves us with an intersection of CVPR 2013-2014 and ICCV 2013.
 
 
-[et al. and Seversky's 2011 "Reshaping 3D..."](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436) cites [Savran's 2010 "Facial action..."](http://dx.doi.org/10.1109/CVPRW.2010.5543263).
+* [et al. and Seversky's 2011 "Reshaping 3D..."](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436) cites [Savran's 2010 "Facial action..."](http://dx.doi.org/10.1109/CVPRW.2010.5543263).
+* == `mas:39263731` cites `mas:50919688`
 
 cvpr_00007.json contains all of `"Year": 2010,`; 9320:9450 is the papers from the venue with ID `50919688`.
 
