@@ -1,5 +1,3 @@
-This dataset overlaps with [[cv foundation]].
-
 Pull the citation network from:
 
 * [CVPR](http://academic.research.microsoft.com/Conference/838/cvpr-computer-vision-and-pattern-recognition?query=CVPR)
@@ -40,3 +38,7 @@ http://academic.research.microsoft.com/About/Help.htm
 The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoftacademic after you sign up for an Azure account and "buy" the free subscription to the dataset.
 
 [A Comparison of Article Search APIs via Blinded Experiment and Developer Review](http://journal.code4lib.org/articles/7738)
+
+### Datas overlap with [[cv foundation]].
+
+[[cv foundation]] contains information about CVPR 2013-2015 and ICCV 2013. What does MAS have?
