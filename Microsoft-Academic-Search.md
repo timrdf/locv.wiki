@@ -131,7 +131,7 @@ That paper (which is [in citseerx](http://citeseerx.ist.psu.edu/viewdoc/summary?
 
 `source/cvpr/papers/51107940_words.txt:[6] Y. Huang, Q. Liu, and D. Metaxas. Video object segmentation by hypergraph cut. In CVPR, 2009. 2369`
 
-### Conference Proceeding listing
+### (1/3) Conference Proceeding listing
 
 ```
 {
@@ -245,3 +245,7 @@ That paper (which is [in citseerx](http://citeseerx.ist.psu.edu/viewdoc/summary?
     "__type": "Publication:http://research.microsoft.com"
 }
 ```
+
+### (2/3) Citation of publication listing
+
+### (3/3) Publication listing's references
