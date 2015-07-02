@@ -89,3 +89,27 @@ Who cites whom?
 
 
 `grep '"Year":' automatic/cvpr/*.json | awk '{print $3}' | sort -u` gives years 1983-2014.
+
+
+`automatic/cvpr/references/50919688/references_00000.json` lists and describes the 17 papers that `mas:50919688` (i.e. [Savran's 2010 "Facial action..."](http://dx.doi.org/10.1109/CVPRW.2010.5543263)) cites:
+
+```
+        "Publication": {
+            "EndIdx": 17,
+            "Result": [
+                {
+                    "Abstract": "This paper presents a completely automated facial action and facial expression recognition system using 2D+3D images recorded in real-time by a structured light sensor. It is b
+ased on local feature tracking and rule-based classification of geometric, appearance and surface curvature measurements. Several experiments conducted under relatively non-controlled conditions demonstrate th
+e accuracy and robustness of the approach.",
+                    "Author": [
+                        {
+                            "Affiliation": null,
+                            "CitationCount": 0,
+                            "DisplayPhotoURL": null,
+                            "FirstName": "Filareti",
+                            "GIndex": 0,
+                            "HIndex": 0,
+                            "HomepageURL": null,
+                            "ID": 3424706,
+                            "LastName": "Tsalakanidou",
+```
