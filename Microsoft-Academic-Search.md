@@ -47,10 +47,7 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 
 [Yanhui Huang's "Reshaping 3D..."](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436) cites [Savran's "Facial action..."](http://dx.doi.org/10.1109/CVPRW.2010.5543263).
 
-cvpr_00007.json 9320:9450
-
-* `http://dx.doi.org/10.1109/CVPRW.2010.5543263` via google / ieeexplorer
-* `................./10.1109/CVPRW.2010.5543263` via the json
+cvpr_00007.json contains all of `"Year": 2010,`; 9320:9450 is the papers from the venue with ID `50919688`.
 
 ```
  9320                 {
@@ -85,5 +82,9 @@ cvpr_00007.json 9320:9450
  9445                     "ReferenceCount": 17,
  9446                     "Title": "Facial action unit detection: 3D versus 2D modality",
 ```
+
+* `http://dx.doi.org/10.1109/CVPRW.2010.5543263` via google / ieeexplorer
+* `................./10.1109/CVPRW.2010.5543263` via the json
+
 
 `grep '"Year":' automatic/cvpr/*.json | awk '{print $3}' | sort -u` gives years 1983-2014.
