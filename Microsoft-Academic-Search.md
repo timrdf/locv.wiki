@@ -80,3 +80,5 @@ cvpr_00007.json 9320:9450
  9445                     "ReferenceCount": 17,
  9446                     "Title": "Facial action unit detection: 3D versus 2D modality",
 ```
+
+`grep '"Year":' automatic/cvpr/*.json | awk '{print $3}' | sort -u` gives years 1983-2014.
