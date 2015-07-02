@@ -1,3 +1,5 @@
+This dataset overlaps with [[cv foundation]].
+
 Pull the citation network from:
 
 * [CVPR](http://academic.research.microsoft.com/Conference/838/cvpr-computer-vision-and-pattern-recognition?query=CVPR)
