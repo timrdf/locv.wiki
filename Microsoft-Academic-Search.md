@@ -41,8 +41,8 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 ### Datas overlap with cv-foundation.org
 
 * [[cv foundation]] contains information about CVPR 2013-2015 and ICCV 2013.
-* MAS has CVPR 1983-2014
-* That leaves us with an intersection of CVPR 2013-2014 and ICCV ??
+* MAS has CVPR 1983-2014 and ICCV 1986-2013.
+* That leaves us with an intersection of CVPR 2013-2014 and ICCV 2013.
 
 cvpr_00007.json 9320:9450
 
