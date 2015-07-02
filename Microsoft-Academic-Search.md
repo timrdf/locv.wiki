@@ -45,8 +45,8 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 * That leaves us with an intersection of CVPR 2013-2014 and ICCV 2013.
 
 
-[Reshaping 3D facial scans for facial appearance modeling and 3D facial expression analysis](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436) cites [
-Facial action unit detection: 3D versus 2D modality](http://dx.doi.org/10.1109/CVPRW.2010.5543263).
+[Reshaping 3D facial scans for facial appearance modeling and 3D facial expression analysis](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436)
+* cites [Facial action unit detection: 3D versus 2D modality](http://dx.doi.org/10.1109/CVPRW.2010.5543263).
 
 cvpr_00007.json 9320:9450
 
