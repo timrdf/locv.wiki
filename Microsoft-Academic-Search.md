@@ -45,8 +45,7 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 * That leaves us with an intersection of CVPR 2013-2014 and ICCV 2013.
 
 
-[Yanhui Huang's "Reshaping 3D facial scans..."](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436)
-* cites [Savran's "Facial action unit detection..."](http://dx.doi.org/10.1109/CVPRW.2010.5543263).
+[Yanhui Huang's "Reshaping 3D facial scans..."](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5771436) cites [Savran's "Facial action unit detection..."](http://dx.doi.org/10.1109/CVPRW.2010.5543263).
 
 cvpr_00007.json 9320:9450
 
