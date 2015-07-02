@@ -130,3 +130,118 @@ That paper (which is [in citseerx](http://citeseerx.ist.psu.edu/viewdoc/summary?
 ### Who cites Y. Huang
 
 `source/cvpr/papers/51107940_words.txt:[6] Y. Huang, Q. Liu, and D. Metaxas. Video object segmentation by hypergraph cut. In CVPR, 2009. 2369`
+
+### Conference Proceeding listing
+
+```
+{
+    "Abstract": "Distance metric learning plays an important role in many vision problems. Previous work of quadratic Mahalanobis metric learning usually needs to solve a semidefinite programming (SDP) problem. A standard interiorpoint SDP solver has a complexity of O(D 6:5 ) (with D the dimension of input data), and can only solve problems up to a few thousand variables. Since the number", 
+    "Author": [
+        {
+            "Affiliation": null, 
+            "CitationCount": 0, 
+            "DisplayPhotoURL": null, 
+            "FirstName": "Chunhua", 
+            "GIndex": 0, 
+            "HIndex": 0, 
+            "HomepageURL": null, 
+            "ID": 3407483, 
+            "LastName": "Shen", 
+            "MiddleName": "", 
+            "NativeName": null, 
+            "PublicationCount": 0, 
+            "ResearchInterestDomain": null, 
+            "__type": "Author:http://research.microsoft.com"
+        }, 
+        {
+            "Affiliation": null, 
+            "CitationCount": 0, 
+            "DisplayPhotoURL": null, 
+            "FirstName": "Junae", 
+            "GIndex": 0, 
+            "HIndex": 0, 
+            "HomepageURL": null, 
+            "ID": 3827112, 
+            "LastName": "Kim", 
+            "MiddleName": "", 
+            "NativeName": null, 
+            "PublicationCount": 0, 
+            "ResearchInterestDomain": null, 
+            "__type": "Author:http://research.microsoft.com"
+        }, 
+        {
+            "Affiliation": null, 
+            "CitationCount": 0, 
+            "DisplayPhotoURL": null, 
+            "FirstName": "Lei", 
+            "GIndex": 0, 
+            "HIndex": 0, 
+            "HomepageURL": null, 
+            "ID": 52946741, 
+            "LastName": "Wang", 
+            "MiddleName": "", 
+            "NativeName": null, 
+            "PublicationCount": 0, 
+            "ResearchInterestDomain": null, 
+            "__type": "Author:http://research.microsoft.com"
+        }
+    ], 
+    "CitationContext": [], 
+    "CitationCount": 0, 
+    "Conference": {
+        "CFP": null, 
+        "CitationCount": 0, 
+        "EndYear": 0, 
+        "FullName": "Computer Vision and Pattern Recognition", 
+        "HomepageURL": null, 
+        "ID": 838, 
+        "PublicationCount": 0, 
+        "ResearchInterestDomain": null, 
+        "ShortName": "CVPR", 
+        "StartYear": 0, 
+        "__type": "Conference:http://research.microsoft.com"
+    }, 
+    "DOI": "10.1109/CVPR.2011.5995447", 
+    "FullVersionURL": [
+        "http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=05995447", 
+        "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5995447"
+    ], 
+    "ID": 51108058, 
+    "Journal": null, 
+    "Keyword": [
+        {
+            "CitationCount": 0, 
+            "ID": 10495, 
+            "Name": "Distance Metric Learning", 
+            "PublicationCount": 0, 
+            "__type": "Keyword:http://research.microsoft.com"
+        }, 
+        {
+            "CitationCount": 0, 
+            "ID": 18070, 
+            "Name": "High Dimensionality", 
+            "PublicationCount": 0, 
+            "__type": "Keyword:http://research.microsoft.com"
+        }, 
+        {
+            "CitationCount": 0, 
+            "ID": 36989, 
+            "Name": "semidefinite program", 
+            "PublicationCount": 0, 
+            "__type": "Keyword:http://research.microsoft.com"
+        }, 
+        {
+            "CitationCount": 0, 
+            "ID": 60235, 
+            "Name": "Learning Problems", 
+            "PublicationCount": 0, 
+            "__type": "Keyword:http://research.microsoft.com"
+        }
+    ], 
+    "ReferenceCount": 20, 
+    "Title": "A scalable dual approach to semidefinite metric learning", 
+    "Type": 1, 
+    "Year": 2011, 
+    "__type": "Publication:http://research.microsoft.com"
+}
+```
