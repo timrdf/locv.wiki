@@ -113,3 +113,14 @@ e accuracy and robustness of the approach.",
                             "ID": 3424706,
                             "LastName": "Tsalakanidou",
 ```
+
+`mas:51098557` cites another one of Sarvan's paper (from `source/cvpr/papers/51098557_words.txt`):
+
+```
+[18] A. Savran, N. AlyE`uz, H. Dibeklio^glu, O. CE" eliktutan,
+
+B. GE`okberk, B. Sankur, and L. Akarun. Bosphorus database
+for 3D face analysis. In First COST 2101 Workshop on Biometrics and Identity Management, May 2008. 49
+```
+
+That paper (which is [in citseerx](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.214.6819)) is described in `automatic/cvpr/cvpr_00003.json` with `"ID": 51098557` but unfortunately MAS didn't seem to find any citations to it `automatic/cvpr/citations/51098557/citations_00000.json`
