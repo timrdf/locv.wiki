@@ -41,3 +41,39 @@ The dataset is available from https://datamarket.azure.com/dataset/mrc/microsoft
 ### Datas overlap with cv-foundation.org
 
 [[cv foundation]] contains information about CVPR 2013-2015 and ICCV 2013. What does MAS have?
+
+cvpr_00007.json 9320:9450
+
+```
+ 9320                 {
+ 9321                     "Abstract": "In human facial behavioral analysis, Action Unit (AU) coding is a powerful instrument to cope with the diversity of facial expressions. Almost all of the work in the lite
+      rature for facial action recognition is based on 2D camera images. Given the performance limitations in AU detection with 2D data, 3D facial surface information appears as a viable alternative. 3D system
+      s",
+ 9322                     "Author": [
+ 9323                         {
+ 9324                             "Affiliation": null,
+ 9325                             "CitationCount": 0,
+ 9326                             "DisplayPhotoURL": null,
+ 9327                             "FirstName": "Arman",
+ 9328                             "GIndex": 0,
+ 9329                             "HIndex": 0,
+ 9330                             "HomepageURL": null,
+ 9331                             "ID": 3596951,
+ 9332                             "LastName": "Savran",
+
+ 9374                     "Conference": {
+ 9375                         "CFP": null,
+ 9376                         "CitationCount": 0,
+ 9377                         "EndYear": 0,
+ 9378                         "FullName": "Computer Vision and Pattern Recognition",
+ 9379                         "HomepageURL": null,
+ 9380                         "ID": 838,
+
+ 9387                     "DOI": "10.1109/CVPRW.2010.5543263",
+
+
+ 9392                     "ID": 50919688,
+
+ 9445                     "ReferenceCount": 17,
+ 9446                     "Title": "Facial action unit detection: 3D versus 2D modality",
+```
