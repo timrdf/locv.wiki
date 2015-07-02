@@ -133,6 +133,8 @@ That paper (which is [in citseerx](http://citeseerx.ist.psu.edu/viewdoc/summary?
 
 ### (1/3) Conference Proceeding listing
 
+`./automatic/cvpr/cvpr_00005.json`
+
 ```
 {
     "Abstract": "Distance metric learning plays an important role in many vision problems. Previous work of quadratic Mahalanobis metric learning usually needs to solve a semidefinite programming (SDP) problem. A standard interiorpoint SDP solver has a complexity of O(D 6:5 ) (with D the dimension of input data), and can only solve problems up to a few thousand variables. Since the number", 
