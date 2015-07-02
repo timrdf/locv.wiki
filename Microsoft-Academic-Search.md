@@ -127,7 +127,7 @@ for 3D face analysis. In First COST 2101 Workshop on Biometrics and Identity Man
 
 That paper (which is [in citseerx](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.214.6819)) is described in `automatic/cvpr/cvpr_00003.json` with `"ID": 51098557` but unfortunately MAS didn't seem to find any citations to it `automatic/cvpr/citations/51098557/citations_00000.json`
 
-### PDF of most cited
+### Most cited with a PDF
 
 The most cited publication that we have a PDF for: `mas:39261415` (in `automatic/cvpr/cvpr_00005.json`)
 
