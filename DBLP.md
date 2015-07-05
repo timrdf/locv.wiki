@@ -1,1 +1,5 @@
 [source/dblp.uni-trier.de/dblp/version/latest](https://github.com/timrdf/locv/tree/master/data/source/dblp.uni-trier.de/dblp/version/latest)
+
+
+* [XML document structure](http://dblp.dagstuhl.de/faq/What+do+I+find+in+dblp+xml.html)
+* [Parser](http://dblp.dagstuhl.de/faq/How+to+parse+dblp+xml.html)
