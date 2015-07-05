@@ -22,3 +22,30 @@ The XML document has three types of elements:
    <ee>http://dx.doi.org/10.1007/BF03036466</ee>
 </article>
 ```
+
+http://dblp.uni-trier.de/rec/rdf/journals/acta/Saxena96.rdf gives
+
+```
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dblp: <http://dblp.uni-trier.de/rdf/schema-2015-01-26#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1> .
+@prefix bibtex: <http://data.bibbase.org/ontology/#> .
+
+<http://dblp.uni-trier.de/rec/journals/acta/Saxena96>
+    dblp:authoredBy <http://dblp.uni-trier.de/pers/s/Saxena:Sanjeev> ;
+    dblp:bibtexType bibtex:Article ;
+    dblp:pageNumbers "607-619" ;
+    dblp:primaryElectronicEdition <http://dx.doi.org/10.1007/BF03036466> ;
+    dblp:publicationLastModifiedDate "Tue, 11 Jan 2011 17:20:23 +0100" ;
+    dblp:publicationType dblp:Article ;
+    dblp:publishedInJournal "Acta Inf." ;
+    dblp:publishedInJournalVolume "33" ;
+    dblp:publishedInJournalVolumeIssue "7" ;
+    dblp:title "Parallel Integer Sorting and Simulation Amongst CRCW Models." ;
+    dblp:yearOfPublication "1996" ;
+    dcterms:license <http://www.opendatacommons.org/licenses/by/> ;
+    a dblp:Publication ;
+    owl:sameAs <http://dblp.org/rec/journals/acta/Saxena96> .
+```
