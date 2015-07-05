@@ -2,4 +2,4 @@
 
 
 * [XML document structure](http://dblp.dagstuhl.de/faq/What+do+I+find+in+dblp+xml.html)
-* [Parser](http://dblp.dagstuhl.de/faq/How+to+parse+dblp+xml.html)
+* [Parser](http://dblp.dagstuhl.de/faq/How+to+parse+dblp+xml.html) and [simpleparser/](http://dblp.uni-trier.de/db/about/simpleparser/)
