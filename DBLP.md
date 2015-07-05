@@ -34,18 +34,18 @@ http://dblp.uni-trier.de/rec/rdf/journals/acta/Saxena96.rdf gives
 @prefix bibtex:  <http://data.bibbase.org/ontology/#> .
 
 <http://dblp.uni-trier.de/rec/journals/acta/Saxena96>
-    dblp:authoredBy <http://dblp.uni-trier.de/pers/s/Saxena:Sanjeev> ;
-    dblp:bibtexType bibtex:Article ;
-    dblp:pageNumbers "607-619" ;
-    dblp:primaryElectronicEdition <http://dx.doi.org/10.1007/BF03036466> ;
-    dblp:publicationLastModifiedDate "Tue, 11 Jan 2011 17:20:23 +0100" ;
-    dblp:publicationType dblp:Article ;
-    dblp:publishedInJournal "Acta Inf." ;
-    dblp:publishedInJournalVolume "33" ;
-    dblp:publishedInJournalVolumeIssue "7" ;
-    dblp:title "Parallel Integer Sorting and Simulation Amongst CRCW Models." ;
-    dblp:yearOfPublication "1996" ;
+    a dblp:Publication;
+    dblp:publicationType dblp:Article;
+    dblp:bibtexType    bibtex:Article;
+    dblp:title      "Parallel Integer Sorting and Simulation Amongst CRCW Models.";
+    dblp:authoredBy <http://dblp.uni-trier.de/pers/s/Saxena:Sanjeev>;
+    dblp:publicationLastModifiedDate   "Tue, 11 Jan 2011 17:20:23 +0100";
+    dblp:publishedInJournal            "Acta Inf.";
+    dblp:yearOfPublication             "1996";
+    dblp:publishedInJournalVolume      "33";
+    dblp:publishedInJournalVolumeIssue "7";
+    dblp:pageNumbers                   "607-619";
     dcterms:license <http://www.opendatacommons.org/licenses/by/> ;
-    a dblp:Publication ;
-    owl:sameAs <http://dblp.org/rec/journals/acta/Saxena96> .
+    dblp:primaryElectronicEdition <http://dx.doi.org/10.1007/BF03036466> ;
+    owl:sameAs                    <http://dblp.org/rec/journals/acta/Saxena96> .
 ```
