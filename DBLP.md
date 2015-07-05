@@ -50,4 +50,6 @@ http://dblp.uni-trier.de/rec/rdf/journals/acta/Saxena96.rdf gives
     owl:sameAs                    <http://dblp.org/rec/journals/acta/Saxena96> .
 ```
 
-[grddl.xsl](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/src/grddl.xsl) run by [conversion trigger](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/version/latest/convert.sh#L16) produces 20 million triples.
+[grddl.xsl](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/src/grddl.xsl) run by [conversion trigger](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/version/latest/convert.sh#L16) produces 220,238,696 triples.
+
+1,276,140 "electronic editions" `<db/journals/dr/Bertino00.html>`, ftp://ftp.research.microsoft.com/pub/debull/A05june/gray.ps, http://arxiv.org/abs/0708.1512, http://content.iospress.com/articles/in-silico-biology/isb00337, http://dl.acm.org/citation.cfm?id=543519, http://doi.acm.org/10.1145/1015530.1015577, http://afp.sourceforge.net/entries/Roy_Floyd_Warshall.shtml, http://doi.ieeecomputersociety.org/10.1109/2.485858, http://dx.doi.org/10.1002/asi.20883, http://eprint.iacr.org/2004/152, http://search.ieice.org/bin/summary.php?id=e93-b_1_125
