@@ -26,12 +26,12 @@ The XML document has three types of elements:
 http://dblp.uni-trier.de/rec/rdf/journals/acta/Saxena96.rdf gives
 
 ```
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix dblp: <http://dblp.uni-trier.de/rdf/schema-2015-01-26#> .
-@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix dblp:    <http://dblp.uni-trier.de/rdf/schema-2015-01-26#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix foaf: <http://xmlns.com/foaf/0.1> .
-@prefix bibtex: <http://data.bibbase.org/ontology/#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1> .
+@prefix bibtex:  <http://data.bibbase.org/ontology/#> .
 
 <http://dblp.uni-trier.de/rec/journals/acta/Saxena96>
     dblp:authoredBy <http://dblp.uni-trier.de/pers/s/Saxena:Sanjeev> ;
