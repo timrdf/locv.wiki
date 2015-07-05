@@ -50,4 +50,4 @@ http://dblp.uni-trier.de/rec/rdf/journals/acta/Saxena96.rdf gives
     owl:sameAs                    <http://dblp.org/rec/journals/acta/Saxena96> .
 ```
 
-[grddl.xsl](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/src/grddl.xsl)
+[grddl.xsl](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/src/grddl.xsl) run by [conversion trigger](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/version/latest/convert.sh#L16) produces 20 million triples.
