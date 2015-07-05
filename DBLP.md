@@ -49,3 +49,5 @@ http://dblp.uni-trier.de/rec/rdf/journals/acta/Saxena96.rdf gives
     dblp:primaryElectronicEdition <http://dx.doi.org/10.1007/BF03036466> ;
     owl:sameAs                    <http://dblp.org/rec/journals/acta/Saxena96> .
 ```
+
+[grddl.xsl](https://github.com/timrdf/locv/blob/master/data/source/dblp.uni-trier.de/dblp/src/grddl.xsl)
