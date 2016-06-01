@@ -1,3 +1,5 @@
+see https://github.com/karpathy/researchlei/issues/4
+
 Pull the citation network from:
 
 * [[CVPR]]
